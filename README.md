@@ -62,6 +62,7 @@ Linkedin
 https://www.linkedin.com/in/prof-dr-ibrahim-saad-b038b498/
 <img width="1866" height="2761" alt="screenshot-2026-11-30-161357" src="https://github.com/user-attachments/assets/d1e6339e-618d-4f85-a9e7-8d682edcdee3" />
 
+<img width="1866" height="2729" alt="screenshot-2026-12-01-195419" src="https://github.com/user-attachments/assets/febae93d-1318-415a-9871-3255e5110932" />
 
 <img width="1710" height="744" alt="image" src="https://github.com/user-attachments/assets/90997f4b-e004-4339-8081-fdf18897c7be" />
 

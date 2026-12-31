@@ -1,6 +1,6 @@
 اقدم اليكم احدث اعمالى واخر اصدار واحدثه من برنامج حمايه الخزن الالكترونيه 
 🛡️ Dr.Saad Password Manager
-البرنامج نسخه موجهه للكمبيوتر  بنظام ويندوز 64 بت + نسخه موجهه للموبيل بنظام اندرويد 
+البرنامج نسخه موجهه للكمبيوتر  بنظام ويندوز 64 بت - 32 بت ليعمل مع اصدارات الويندوز الاقدم + نسخه موجهه للموبيل بنظام اندرويد 
 البرنامج عباره عن 3 *1 
 Tow Factor Authenticator⏱️ 
 ده لوحده عباره عن تطبيق لميكروسوفت وجوجل للتحقق من صاحب الحساب عن طريق مطابقه الرقم السرى المتغير 
@@ -27,7 +27,7 @@ Tow Factor Authenticator⏱️
 
 Here is my latest work and the newest release of my electronic password protection software:
 Dr.Saad Password Manager
-The program comes in two versions: one for computers running 64-bit Windows, and one for mobile devices running Android.
+The program comes in two versions: one for computers running 64-bit -32 bit (older legacy windows) , and one for mobile devices running Android.
 The program is a 3-in-1 tool:
 Two-Factor Authenticator: An authenticator app for Microsoft and Google accounts that verifies the account owner by matching a changing numeric code.
 Secure vault: An electronic vault for storing and protecting any password, website, card, bank account, or other sensitive data, using the highest encryption standards.
@@ -60,10 +60,11 @@ Tiktok
 https://www.tiktok.com/@dr_ibrahim_saad
 Linkedin
 https://www.linkedin.com/in/prof-dr-ibrahim-saad-b038b498/
-<img width="1866" height="2761" alt="screenshot-2026-11-30-161357" src="https://github.com/user-attachments/assets/d1e6339e-618d-4f85-a9e7-8d682edcdee3" />
 
-<img width="1866" height="2729" alt="screenshot-2026-12-01-195419" src="https://github.com/user-attachments/assets/febae93d-1318-415a-9871-3255e5110932" />
+<img width="1859" height="2729" alt="Eng " src="https://github.com/user-attachments/assets/0a416b73-d06d-445e-b800-12679071bfa6" />
 
-<img width="1710" height="744" alt="image" src="https://github.com/user-attachments/assets/90997f4b-e004-4339-8081-fdf18897c7be" />
+<img width="1859" height="2765" alt="Ar" src="https://github.com/user-attachments/assets/96aa071b-9289-4f94-bd8b-1d95fdff2297" />
+
+<img width="1710" height="744" alt="image" src="https://github.com/user-attachments/assets/fc82d4df-f754-4f2a-b046-785b5d570ffe" />
 
 
